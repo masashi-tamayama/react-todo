@@ -52,7 +52,7 @@ export const Todo = () => {
         onClick={onClickAdd}
         disabled={isMaxLimitedIncompleteTodos}
       />
-      {isMaxLimitedIncompleteTodos >= 5 && (
+      {isMaxLimitedIncompleteTodos && (
         <p style={{ color: "red" }}>
           登録できるTODOは5個までだよ〜。消化しろ〜。
         </p>
